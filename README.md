@@ -92,8 +92,5 @@ dotnet build OOTafeProject.Tests/OOTafeProject.Tests.csproj --no-restore -m:1 -n
 dotnet run --project OOTafeProject.Tests/OOTafeProject.Tests.csproj --no-build --no-restore
 ```
 
-## Verified Status
 
-- Application build re-checked on 10 June 2026
-- Automated tests re-checked on 10 June 2026 with `2/2` tests passing
-- Live desktop runtime, Docker-backed database flow, and final screenshots still need to be completed on the submission machine
+
