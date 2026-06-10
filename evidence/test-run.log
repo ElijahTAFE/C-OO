@@ -1,0 +1,6 @@
+Date: 10 June 2026
+Command: env AVALONIA_TELEMETRY_OPTOUT=1 dotnet run --project OOTafeProject.Tests/OOTafeProject.Tests.csproj --no-build --no-restore
+
+PASS summary adds everything up properly
+PASS date range only keeps the right activities
+2/2 tests passed.
