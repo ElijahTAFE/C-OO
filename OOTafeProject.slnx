@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OOTafeProject.csproj" />
+  <Project Path="OOTafeProject.Tests/OOTafeProject.Tests.csproj" />
+</Solution>
